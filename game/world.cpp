@@ -1,4 +1,4 @@
-﻿#include "world.h"
+#include "world.h"
 #include "screen.h"
 #include <cstdlib>
 
@@ -18,7 +18,7 @@ static void makeGrass()
     int h2 = 7;
     for (int x = 0; x < W; x++)
     {
-        h1 = clampValue(h1 + (std::rand() % 3) - 1, 8, 12);
+        h1 = clampValue(h1 + (std::rand() % 3) - 1, 8, 13);
         grassBack[x] = h1;
 
         h2 = clampValue(h2 + (std::rand() % 3) - 1, 5, 8);
