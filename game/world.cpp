@@ -21,7 +21,7 @@ static void makeGrass()
         h1 = clampValue(h1 + (std::rand() % 3) - 1, 8, 13);
         grassBack[x] = h1;
 
-        h2 = clampValue(h2 + (std::rand() % 3) - 1, 5, 8);
+        h2 = clampValue(h2 + (std::rand() % 3) - 1, 5, 9);
         grassFront[x] = h2;
     }
 }
