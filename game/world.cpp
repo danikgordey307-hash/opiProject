@@ -38,7 +38,7 @@ void drawBackground()
     for (int x = 7; x <= 13; x++) setPixel(x, 4, CLOUD);
     for (int x = 8; x <= 12; x++) setPixel(x, 3, CLOUD);
     for (int x = 32; x <= 39; x++) setPixel(x, 6, CLOUD);
-    for (int x = 34; x <= 38; x++) setPixel(x, 5, CLOUD);
+    for (int x = 34; x <= 37; x++) setPixel(x, 5, CLOUD);
 
     for (int x = 0; x < W; x++)
     {
