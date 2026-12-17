@@ -53,7 +53,7 @@ void drawForeground()
 {
     for (int x = 0; x < W; x++)
     {
-        for (int y = H - grassFront[x]; y < H - 3; y++)
+        for (int y = H - grassFront[x]; y < H - 2; y++)
         {
             setPixel(x, y, GRASS_FRONT);
         }
